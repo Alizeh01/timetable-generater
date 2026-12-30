@@ -1,0 +1,36 @@
+{
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "slots": [
+    { "id": "s1", "start": "09:00", "end": "10:00" },
+    { "id": "s2", "start": "10:00", "end": "11:00" },
+    { "id": "s3", "start": "11:00", "end": "12:00" },
+    { "id": "s4", "start": "12:00", "end": "13:00" },
+    { "id": "s5", "start": "14:00", "end": "15:00" },
+    { "id": "s6", "start": "15:00", "end": "16:00" }
+  ],
+  "instructors": [
+    { "id": "T-01", "name": "Dr. Ayesha Khan", "unavailable": ["Friday|s5", "Friday|s6"] },
+    { "id": "T-02", "name": "Bilal Ahmed", "unavailable": ["Monday|s1", "Monday|s2", "Monday|s3"] },
+    { "id": "T-03", "name": "Dr. Sana Malik", "unavailable": ["Wednesday|s1", "Wednesday|s2", "Wednesday|s3", "Wednesday|s4", "Wednesday|s5", "Wednesday|s6"] },
+    { "id": "T-04", "name": "Hamza Raza", "unavailable": [] }
+  ],
+  "rooms": [
+    { "id": "R-101", "capacity": 50, "type": "lecture" },
+    { "id": "R-102", "capacity": 40, "type": "lecture" },
+    { "id": "Lab-1", "capacity": 50, "type": "lab" }
+  ],
+  "sections": [
+    { "id": "BSCS-5A", "size": 45 },
+    { "id": "BSCS-5B", "size": 38 }
+  ],
+  "courses": [
+    { "id": "c1", "code": "SCD", "title": "Software Construction and Development", "sessions": 2, "instructorId": "T-01", "sectionId": "BSCS-5A", "lab": false },
+    { "id": "c2", "code": "SCD Lab", "title": "Software Construction Lab", "sessions": 1, "instructorId": "T-04", "sectionId": "BSCS-5A", "lab": true },
+    { "id": "c3", "code": "COAL", "title": "Computer Organization and Assembly", "sessions": 2, "instructorId": "T-02", "sectionId": "BSCS-5A", "lab": false },
+    { "id": "c4", "code": "SPM", "title": "Software Project Management", "sessions": 2, "instructorId": "T-03", "sectionId": "BSCS-5A", "lab": false },
+    { "id": "c5", "code": "SCD", "title": "Software Construction and Development", "sessions": 2, "instructorId": "T-01", "sectionId": "BSCS-5B", "lab": false },
+    { "id": "c6", "code": "SCD Lab", "title": "Software Construction Lab", "sessions": 1, "instructorId": "T-04", "sectionId": "BSCS-5B", "lab": true },
+    { "id": "c7", "code": "COAL", "title": "Computer Organization and Assembly", "sessions": 2, "instructorId": "T-02", "sectionId": "BSCS-5B", "lab": false },
+    { "id": "c8", "code": "DBS", "title": "Database Systems", "sessions": 2, "instructorId": "T-03", "sectionId": "BSCS-5B", "lab": false }
+  ]
+}
